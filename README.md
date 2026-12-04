@@ -2,8 +2,8 @@
 
 Desenvolvedor Full Stack, atuando com inovação no Porto do Itaqui. Trabalho com React, Python e FastAPI, tenho formação em Back-End com Java pelo Jovem Tech e desenvolvo soluções de IA com RAG e agentes.
 
-[![Blog](https://img.shields.io/website?label=portifolio&style=for-the-badge&url=https://sujeitoprogramador.com/)](https://ptfwf.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/willame-silva-5896a026a/)
+[![Blog](https://img.shields.io/website?label=portifolio&style=for-the-badge&url=https://willamesilva.netlify.app/)](https://willamesilva.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/willamesilvadev/)
 [![Whatsapp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+5598982221376)
 
 ### Technologies
